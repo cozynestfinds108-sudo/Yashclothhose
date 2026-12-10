@@ -1,0 +1,6 @@
+{
+  "name": "Shivay Growth Studio — Clothing Commerce SaaS",
+  "description": "Multi-tenant Clothing E-Commerce SaaS with Yash Cloth House demo tenant",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
